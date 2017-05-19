@@ -19,3 +19,5 @@ As I encountered tool needs, I realized that a single tool could cover lots of n
 * can make data reusable
 * can share data modification
 * don't require programmer skills
+# My Purpose
+I would like to inspire a team to build an easy to use tool that allows to fullfil most of project management tasks but also be used by anybody to manage grocery lists or knowledge organisation.
