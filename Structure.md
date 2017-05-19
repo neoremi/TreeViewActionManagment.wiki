@@ -14,7 +14,7 @@ In a .pa file data structure include the folowing lines :
 
 [structure]
 
-nbcol = <how many culumns>
+nbcol = 2
 
 idpos = <position of id (0 by default)>
 
