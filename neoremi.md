@@ -2,6 +2,8 @@
 I'm quite old and exeprimented in project and quality management. I'm interested in Python programming but I am an application designer rather than a programmer.
 
 For this project, I work with Eclipse on Linux (Ubuntu) and Windows...
+
+For french speaking people... Regarding my works and experiences, I gathered them in a Plone site : [Qualité des Projets du SI](http://www.qualiteprojets.com/)
 # My tools experience
 During my carrier I had to use and develop many Excel tools to plan, check, collect and organize data and I used to write advanced VBA macros.
 
