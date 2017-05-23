@@ -9,6 +9,9 @@ The secondary view enables to create a hierachy in a special characterisitic (st
 
 ![timeline organization](https://github.com/neoremi/TreeViewActionManagment/blob/master/screenshot/multiview1.png)......![stakeholder organization](https://github.com/neoremi/TreeViewActionManagment/blob/master/screenshot/multiview2.png)
 
+On the left screeshot : the main view that organize data according to timeline.
+
+On the rigth screenshot : the secondary view base on stakeholders organization. All the main view leaves are displayed and additional branch are deduced from main treeview.
 ## Key design elements
 * Views should be restrain to choicelist field
 * Building a view implies to identify leaves and branches in the main treeview because manipulations on the main view should have impacts on secondary view according to this classification
