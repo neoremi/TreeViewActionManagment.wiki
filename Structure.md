@@ -1,4 +1,5 @@
-# Files
+# Files![File organization](https://github.com/neoremi/TreeViewActionManagment/blob/master/screenshot/pascal_archi.png)
+
 ## pascal.py
 Main application to manage data.
 ## paparams.py
