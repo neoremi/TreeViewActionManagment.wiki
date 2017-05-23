@@ -1,5 +1,5 @@
 # Future Features should be...
-* More than one master-slave organisation for the same file
+* [More than one master-slave organisation for the same file](https://github.com/neoremi/TreeViewActionManagment/wiki/multiview)
 * Database storing
 * Ordering and filtering according to elements
 * New types of data adding
